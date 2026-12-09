@@ -1,0 +1,486 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Wenna G. Echin | Portfolio</title>
+
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+
+<body>
+
+    <header>
+        <nav class="navbar">
+
+            <a href="#home" class="logo">WGE<span>.</span></a>
+
+            <ul class="nav-links">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#skills">Skills</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+
+        </nav>
+    </header>
+
+
+    <section class="hero" id="home">
+
+        <div class="hero-background" id="hero-background"></div>
+        <div class="hero-overlay"></div>
+
+        <div class="hero-content">
+
+            <div class="hero-text">
+
+                <span class="hero-tag">
+                    WELCOME TO MY PORTFOLIO
+                </span>
+
+                <h1>
+                    Hi, I'm <span>Wenna G. Echin</span>
+                </h1>
+
+                <h2>Software Engineer</h2>
+
+                <h2 class="hero-subtitle">
+                    Computer Science
+                </h2>
+
+                <p>
+                    I am a Computer Science student passionate about
+                    technology, programming, web development, and
+                    becoming a software engineer.
+                </p>
+
+                <a href="#projects" class="hero-btn">
+                    Explore My Work <span>→</span>
+                </a>
+
+            </div>
+
+
+            <!-- PROFILE -->
+            <div class="profile-container">
+
+                <img
+                    src="profile.png"
+                    alt="Wenna's Profile"
+                    class="profile-image"
+                >
+
+            </div>
+
+        </div>
+
+        <div class="carousel-buttons">
+
+            <button id="prev-slide" aria-label="Previous slide">
+                &#8249;
+            </button>
+
+            <button id="next-slide" aria-label="Next slide">
+                &#8250;
+            </button>
+
+        </div>
+
+
+
+        <div class="carousel-controls">
+
+            <div class="slide-info">
+
+                <span id="slide-number">01</span>
+
+                <div class="slide-progress">
+                    <div id="progress-fill"></div>
+                </div>
+
+                <span class="portfolio-label">
+                    MY PORTFOLIO
+                </span>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <section class="skills section" id="skills">
+
+        <div class="section-heading">
+
+            <span class="section-tag">
+                MY TECHNICAL ARSENAL
+            </span>
+
+            <h2>Skills & Technologies</h2>
+
+            <p>
+                Tools and technologies I use while exploring
+                the world of programming and development.
+                Hover over each skill to see my proficiency.
+            </p>
+
+        </div>
+
+
+        <div class="skills-container">
+
+
+            <div class="skill-card">
+
+                <div class="skill-top">
+
+                    <img src="html.png" alt="HTML" class="skill-icon">
+
+                    <div class="skill-information">
+                        <h3>HTML</h3>
+                        <span class="skill-category">WEB STRUCTURE</span>
+                    </div>
+
+                    <span class="skill-number">01</span>
+
+                </div>
+
+                <div class="skill-details">
+                    <span class="skill-level">INTERMEDIATE</span>
+                    <span class="skill-percent">80%</span>
+                </div>
+
+                <div class="skill-bar">
+                    <div class="skill-progress" data-progress="80"></div>
+                </div>
+
+            </div>
+
+
+            <div class="skill-card">
+
+                <div class="skill-top">
+
+                    <img src="css.png" alt="CSS" class="skill-icon">
+
+                    <div class="skill-information">
+                        <h3>CSS</h3>
+                        <span class="skill-category">WEB DESIGN</span>
+                    </div>
+
+                    <span class="skill-number">02</span>
+
+                </div>
+
+                <div class="skill-details">
+                    <span class="skill-level">INTERMEDIATE</span>
+                    <span class="skill-percent">75%</span>
+                </div>
+
+                <div class="skill-bar">
+                    <div class="skill-progress" data-progress="75"></div>
+                </div>
+
+            </div>
+
+
+
+            <div class="skill-card">
+
+                <div class="skill-top">
+
+                    <img src="js.png" alt="JavaScript" class="skill-icon">
+
+                    <div class="skill-information">
+                        <h3>JavaScript</h3>
+                        <span class="skill-category">INTERACTIVITY</span>
+                    </div>
+
+                    <span class="skill-number">03</span>
+
+                </div>
+
+                <div class="skill-details">
+                    <span class="skill-level">BEGINNER</span>
+                    <span class="skill-percent">45%</span>
+                </div>
+
+                <div class="skill-bar">
+                    <div class="skill-progress" data-progress="45"></div>
+                </div>
+
+            </div>
+
+
+            <div class="skill-card">
+
+                <div class="skill-top">
+
+                    <img src="py.png" alt="Python" class="skill-icon">
+
+                    <div class="skill-information">
+                        <h3>Python</h3>
+                        <span class="skill-category">PROGRAMMING</span>
+                    </div>
+
+                    <span class="skill-number">04</span>
+
+                </div>
+
+                <div class="skill-details">
+                    <span class="skill-level">INTERMEDIATE</span>
+                    <span class="skill-percent">65%</span>
+                </div>
+
+                <div class="skill-bar">
+                    <div class="skill-progress" data-progress="65"></div>
+                </div>
+
+            </div>
+
+
+            <div class="skill-card">
+
+                <div class="skill-top">
+
+                    <img src="sql.png" alt="SQL" class="skill-icon">
+
+                    <div class="skill-information">
+                        <h3>SQL</h3>
+                        <span class="skill-category">DATABASE</span>
+                    </div>
+
+                    <span class="skill-number">05</span>
+
+                </div>
+
+                <div class="skill-details">
+                    <span class="skill-level">BEGINNER</span>
+                    <span class="skill-percent">40%</span>
+                </div>
+
+                <div class="skill-bar">
+                    <div class="skill-progress" data-progress="40"></div>
+                </div>
+
+            </div>
+
+
+            <div class="skill-card">
+
+                <div class="skill-top">
+
+                    <img src="bash.png" alt="Bash" class="skill-icon">
+
+                    <div class="skill-information">
+                        <h3>Bash</h3>
+                        <span class="skill-category">COMMAND LINE</span>
+                    </div>
+
+                    <span class="skill-number">06</span>
+
+                </div>
+
+                <div class="skill-details">
+                    <span class="skill-level">BEGINNER</span>
+                    <span class="skill-percent">35%</span>
+                </div>
+
+                <div class="skill-bar">
+                    <div class="skill-progress" data-progress="35"></div>
+                </div>
+
+            </div>
+
+
+        </div>
+
+
+        <div class="skills-footer">
+            <span class="status-dot"></span>
+            CONSTANTLY LEARNING. ALWAYS BUILDING.
+        </div>
+
+    </section>
+
+    <section class="projects section" id="projects">
+
+        <div class="section-heading">
+
+            <span class="section-tag">SELECTED WORK</span>
+
+            <h2>Featured Projects</h2>
+
+            <p>
+                Projects that represent my creativity,
+                technical skills, and learning journey.
+            </p>
+
+        </div>
+
+
+        <div class="projects-container">
+
+
+            <div class="project-card">
+
+                <div class="project-image">
+
+                    <img
+                        src="array.png"
+                        alt="AI Face Detection"
+                    >
+
+                    <span class="project-index">01 / 03</span>
+
+                </div>
+
+                <div class="project-content">
+
+                    <span class="project-category">
+                        ARTIFICIAL INTELLIGENCE
+                    </span>
+
+                    <h3>AI Face Detection</h3>
+
+                    <p>
+                        A computer vision project designed to
+                        detect and locate human faces in images
+                        or through a live camera using image
+                        processing techniques.
+                    </p>
+
+                    <a href="#" class="project-link">
+                        View Project <span>↗</span>
+                    </a>
+
+                </div>
+
+            </div>
+
+            <div class="project-card">
+
+                <div class="project-image">
+
+                    <img
+                        src="personal.png"
+                        alt="Personal Portfolio"
+                    >
+
+                    <span class="project-index">02 / 03</span>
+
+                </div>
+
+                <div class="project-content">
+
+                    <span class="project-category">
+                        WEB DEVELOPMENT
+                    </span>
+
+                    <h3>Personal Portfolio</h3>
+
+                    <p>
+                        A personal website showcasing my
+                        technical skills, projects, creativity,
+                        and development journey.
+                    </p>
+
+                    <a href="#" class="project-link">
+                        View Project <span>↗</span>
+                    </a>
+
+                </div>
+
+            </div>
+
+
+
+            <div class="project-card">
+
+                <div class="project-image">
+
+                    <img
+                        src="network.png"
+                        alt="Network Security Dashboard"
+                    >
+
+                    <span class="project-index">03 / 03</span>
+
+                </div>
+
+                <div class="project-content">
+
+                    <span class="project-category">
+                        CYBERSECURITY
+                    </span>
+
+                    <h3>Network Security Dashboard</h3>
+
+                    <p>
+                        A dashboard concept for monitoring
+                        network activity, analyzing information,
+                        and presenting security-related data.
+                    </p>
+
+                    <a href="#" class="project-link">
+                        View Project <span>↗</span>
+                    </a>
+
+                </div>
+
+            </div>
+
+
+        </div>
+
+    </section>
+
+
+    <section class="contact section" id="contact">
+
+        <div class="section-heading">
+
+            <span class="section-tag">LET'S CONNECT</span>
+
+            <h2>Have Something in Mind?</h2>
+
+            <p>
+                Let's connect, collaborate, and create
+                something meaningful.
+            </p>
+
+        </div>
+
+        <div class="contact-content">
+
+            <p>
+                I'm always open to learning, sharing ideas,
+                and exploring new opportunities in technology.
+            </p>
+
+            <a href="mailto:your-email@example.com" class="contact-btn">
+                Contact Me <span>↗</span>
+            </a>
+
+        </div>
+
+    </section>
+
+
+    <footer>
+
+        <p>
+            &copy; 2026 Wenna G. Echin. All Rights Reserved.
+        </p>
+
+        <span>DESIGNED WITH CREATIVITY & CODE.</span>
+
+    </footer>
+
+</body>
+</html>
